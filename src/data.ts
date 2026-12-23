@@ -1,5 +1,5 @@
 // All site content lives here.
-export const LINKS = { github: 'https://github.com/Janisha2005', linkedin: 'https://www.linkedin.com/in/s-janisha', leetcode: 'https://leetcode.com/u/Janisha_S/', portfolio: 'https://janisha2005.github.io/Janisha-S-Portfolio/' }
+export const LINKS = { github: 'https://github.com/Janisha2005', linkedin: 'https://www.linkedin.com/in/s-janisha', leetcode: 'https://leetcode.com/u/Janisha_S/', portfolio: 'https://janisha-s-portfolio.vercel.app/' }
 export const PROFILE = { email: 'janishasekar@gmail.com', phone: '+91-87786 98801', phoneTel: '+918778698801', resume: 'https://drive.google.com/file/d/1WCz1lG3LCWkBcndYoV-tiYl-HYDSf_0E/view?usp=drive_link', emailjs: { key: 'DgeN98g89k-NTdvln', service: 'service_zwyafok', template: 'template_5t5fbx8' } }
 export const NAV = ['Home', 'About', 'Skills', 'Experience', 'Projects', 'Contact']
 export const TITLES = ['Data Analyst', 'Python Developer', 'Machine Learning Developer', 'Business Intelligence Developer', 'Data Scientist', 'Machine Learning Engineer']
